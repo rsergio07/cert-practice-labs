@@ -1,6 +1,12 @@
 # Solution 02
 
-Three reasons stack up, and `kubectl describe pod` shows them one at a time:
+Three reasons stack up. The first `FailedScheduling` event lists the filters that failed on each node:
+
+```
+0/3 nodes are available: 1 Insufficient memory, 1 node(s) didn't match Pod's node affinity/selector, 1 node(s) had untolerated taint(s).
+```
+
+The third reason only shows up after you fix the first two:
 
 1. The memory request is `64Gi`. No kind node has that much allocatable memory: `Insufficient memory`.
 2. Only one node has `workload=batch`: `didn't match Pod's node affinity/selector`.
