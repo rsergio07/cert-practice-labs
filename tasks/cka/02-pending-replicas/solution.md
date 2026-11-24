@@ -10,7 +10,11 @@ The third reason only shows up after you fix the first two:
 
 1. The memory request is `64Gi`. No kind node has that much allocatable memory: `Insufficient memory`.
 2. Only one node has `workload=batch`: `didn't match Pod's node affinity/selector`.
-3. The required pod anti-affinity allows one `reports` Pod per node, so 3 replicas need 3 eligible nodes. kind here has 2 workers, plus a control plane that is tainted.
+3. The required pod anti-affinity allows one `reports` Pod per node, so 3 replicas need 3 eligible nodes. kind here has 2 workers, plus a control plane that is tainted. With only 1 and 2 fixed, two Pods run and the third reports:
+
+   ```
+   0/3 nodes are available: 1 node(s) had untolerated taint(s), 2 node(s) didn't match pod anti-affinity rules.
+   ```
 
 Fix:
 
