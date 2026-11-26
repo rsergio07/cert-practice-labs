@@ -31,3 +31,4 @@ Try the task before you open `solution.md`.
 | --- | --- | ---: |
 | CKA | 01 A Service with no endpoints | 7 min |
 | CKA | 02 Replicas stuck in Pending | 8 min |
+| CKA | 03 PVC stuck in Pending | 8 min |
