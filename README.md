@@ -33,3 +33,4 @@ Try the task before you open `solution.md`.
 | CKA | 02 Replicas stuck in Pending | 8 min |
 | CKA | 03 A Pod stuck waiting for its volume | 6 min |
 | CKA | 04 A ServiceAccount that can't list Pods | 6 min |
+| CKA | 05 Only the frontend may call the API | 7 min |
