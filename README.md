@@ -34,3 +34,4 @@ Try the task before you open `solution.md`.
 | CKA | 03 A Pod stuck waiting for its volume | 6 min |
 | CKA | 04 A ServiceAccount that can't list Pods | 6 min |
 | CKA | 05 Only the frontend may call the API | 7 min |
+| CKA | 06 A worker node that went NotReady | 7 min |
